@@ -23,6 +23,14 @@ values
 
 select * from pessoa;
 
+CREATE TABLE veiculo(
+	id int AUTO_INCREMENT PRIMARY KEY,
+    modelo varchar(30),
+    placa varchar(7),
+    id_pessoa int NOT NULL,
+    foreign key(id_pessoa) references pessoa(id)
+);
+
 /**********************************************/
 
 create database Escola;
