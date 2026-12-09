@@ -1,0 +1,296 @@
+.root {
+    -cor-verde: #285b36;
+    -cor-verde-escuro: #173d25;
+    -cor-verde-claro: #e8efe8;
+    -cor-branco: #ffffff;
+    -cor-fundo: #f4f6f3;
+    -cor-borda: #d5ddd5;
+    -cor-texto: #111511;
+    -cor-texto-suave: #586158;
+    -cor-erro: #a43131;
+
+    -fx-font-family: "Segoe UI", "Roboto", "Arial", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: -cor-fundo;
+    -fx-text-fill: -cor-texto;
+}
+
+.titulo-app {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -cor-branco;
+}
+
+.subtitulo-app {
+    -fx-font-size: 12px;
+    -fx-text-fill: #dce8dc;
+}
+
+.titulo-pagina {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -cor-verde-escuro;
+}
+
+.titulo-secao {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -cor-verde;
+}
+
+.texto-suave,
+.meta-noticia {
+    -fx-text-fill: -cor-texto-suave;
+}
+
+.mensagem-erro {
+    -fx-text-fill: -cor-erro;
+    -fx-font-weight: bold;
+}
+
+.mensagem-sucesso {
+    -fx-text-fill: -cor-verde;
+    -fx-font-weight: bold;
+}
+
+.button {
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-padding: 7 16 7 16;
+}
+
+.btn-primario {
+    -fx-background-color: -cor-verde;
+    -fx-text-fill: -cor-branco;
+    -fx-font-weight: bold;
+}
+
+.btn-primario:hover,
+.botao-menu-ativo:hover {
+    -fx-background-color: -cor-verde-escuro;
+}
+
+.btn-secundario {
+    -fx-background-color: transparent;
+    -fx-border-color: -cor-verde;
+    -fx-border-radius: 6;
+    -fx-text-fill: -cor-verde-escuro;
+}
+
+.btn-secundario:hover {
+    -fx-background-color: -cor-verde-claro;
+}
+
+.btn-destaque {
+    -fx-background-color: -cor-verde-claro;
+    -fx-text-fill: -cor-verde-escuro;
+    -fx-font-weight: bold;
+}
+
+.btn-perigo {
+    -fx-background-color: -cor-erro;
+    -fx-text-fill: -cor-branco;
+}
+
+.btn-link {
+    -fx-background-color: transparent;
+    -fx-text-fill: -cor-verde;
+    -fx-underline: true;
+    -fx-padding: 2;
+}
+
+.hyperlink {
+    -fx-text-fill: -cor-verde;
+}
+
+.hyperlink:hover {
+    -fx-text-fill: -cor-verde-escuro;
+}
+
+.text-field,
+.password-field,
+.text-area,
+.combo-box,
+.date-picker {
+    -fx-background-color: -cor-branco;
+    -fx-background-radius: 6;
+    -fx-border-color: -cor-borda;
+    -fx-border-radius: 6;
+}
+
+.text-field:focused,
+.password-field:focused,
+.text-area:focused,
+.combo-box:focused {
+    -fx-border-color: -cor-verde;
+}
+
+.text-area .content {
+    -fx-background-color: -cor-branco;
+}
+
+.painel-login-lateral {
+    -fx-background-color: linear-gradient(to bottom right, -cor-verde-escuro, -cor-verde);
+}
+
+.cartao-login {
+    -fx-background-color: -cor-branco;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(17, 21, 17, 0.18), 18, 0, 0, 4);
+}
+
+.barra-topo {
+    -fx-background-color: -cor-verde-escuro;
+    -fx-padding: 10 20 10 20;
+}
+
+.barra-topo .label {
+    -fx-text-fill: -cor-branco;
+}
+
+.badge-perfil,
+.barra-topo .label.badge-perfil {
+    -fx-background-color: -cor-verde;
+    -fx-background-radius: 10;
+    -fx-padding: 2 10 2 10;
+    -fx-text-fill: -cor-branco;
+    -fx-font-weight: bold;
+    -fx-font-size: 11px;
+}
+
+.menu-lateral {
+    -fx-background-color: -cor-verde-claro;
+    -fx-border-color: transparent -cor-borda transparent transparent;
+    -fx-padding: 16 10 16 10;
+}
+
+.botao-menu {
+    -fx-background-color: transparent;
+    -fx-text-fill: -cor-verde-escuro;
+    -fx-alignment: center-left;
+    -fx-font-size: 14px;
+    -fx-padding: 10 14 10 14;
+    -fx-max-width: infinity;
+}
+
+.botao-menu:hover {
+    -fx-background-color: #d8e5d9;
+}
+
+.botao-menu-ativo {
+    -fx-background-color: -cor-verde;
+    -fx-text-fill: -cor-branco;
+}
+
+.area-conteudo {
+    -fx-padding: 20;
+}
+
+.scroll-pane,
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.cartao-noticia {
+    -fx-background-color: -cor-branco;
+    -fx-background-radius: 10;
+    -fx-border-color: -cor-borda;
+    -fx-border-radius: 10;
+    -fx-padding: 14;
+    -fx-cursor: hand;
+}
+
+.cartao-noticia:hover {
+    -fx-effect: dropshadow(gaussian, rgba(17, 21, 17, 0.14), 12, 0, 0, 3);
+    -fx-border-color: -cor-verde;
+}
+
+.cartao-destaque {
+    -fx-border-color: -cor-verde;
+    -fx-border-width: 2;
+    -fx-background-color: -cor-verde-claro;
+}
+
+.titulo-noticia,
+.titulo-leitura {
+    -fx-font-weight: bold;
+    -fx-text-fill: -cor-verde-escuro;
+}
+
+.titulo-noticia {
+    -fx-font-size: 16px;
+}
+
+.resumo-noticia {
+    -fx-text-fill: -cor-texto;
+}
+
+.meta-noticia {
+    -fx-font-size: 11px;
+}
+
+.tag-categoria,
+.tag-destaque {
+    -fx-background-color: -cor-verde;
+    -fx-text-fill: -cor-branco;
+    -fx-background-radius: 10;
+    -fx-padding: 2 10 2 10;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.capa-placeholder {
+    -fx-background-color: -cor-verde-claro;
+    -fx-background-radius: 8;
+}
+
+.titulo-leitura {
+    -fx-font-size: 28px;
+}
+
+.resumo-leitura {
+    -fx-font-size: 16px;
+    -fx-font-style: italic;
+    -fx-text-fill: -cor-texto-suave;
+}
+
+.texto-leitura {
+    -fx-font-size: 15px;
+    -fx-line-spacing: 4px;
+}
+
+.table-view {
+    -fx-background-radius: 8;
+    -fx-border-color: -cor-borda;
+    -fx-border-radius: 8;
+}
+
+.table-view .column-header {
+    -fx-background-color: -cor-verde-claro;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: -cor-verde-escuro;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: -cor-verde;
+}
+
+.table-row-cell:selected .text {
+    -fx-fill: -cor-branco;
+}
+
+.painel-formulario {
+    -fx-background-color: -cor-branco;
+    -fx-background-radius: 10;
+    -fx-border-color: -cor-borda;
+    -fx-border-radius: 10;
+    -fx-padding: 16;
+}
+
+.rotulo-campo {
+    -fx-font-weight: bold;
+    -fx-text-fill: -cor-verde-escuro;
+}

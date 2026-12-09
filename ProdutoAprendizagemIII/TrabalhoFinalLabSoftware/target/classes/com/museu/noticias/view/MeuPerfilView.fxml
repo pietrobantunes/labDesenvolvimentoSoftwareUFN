@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="14.0" stylesheets="@../css/estilo.css"
+      xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.museu.noticias.controller.MeuPerfilController">
+
+    <Label styleClass="titulo-pagina" text="Meu perfil" />
+
+    <HBox spacing="16.0">
+
+        <VBox maxWidth="420.0" spacing="8.0" styleClass="painel-formulario" HBox.hgrow="ALWAYS">
+            <Label styleClass="titulo-secao" text="Dados pessoais" />
+
+            <Label styleClass="rotulo-campo" text="Nome *" />
+            <TextField fx:id="txtNome" />
+
+            <Label styleClass="rotulo-campo" text="E-mail *" />
+            <TextField fx:id="txtEmail" />
+
+            <HBox alignment="CENTER_LEFT" spacing="8.0">
+                <Label styleClass="rotulo-campo" text="Perfil:" />
+                <Label fx:id="lblPerfil" styleClass="badge-perfil" text="LEITOR" />
+            </HBox>
+            <Label fx:id="lblDataCadastro" styleClass="meta-noticia" text="Cadastrado em: —" />
+
+            <Label fx:id="lblMensagemDados" managed="false" visible="false" wrapText="true" />
+
+            <HBox alignment="CENTER_RIGHT">
+                <Button onAction="#onSalvarDados" styleClass="btn-primario" text="Salvar dados" />
+            </HBox>
+        </VBox>
+
+        <VBox maxWidth="420.0" spacing="8.0" styleClass="painel-formulario" HBox.hgrow="ALWAYS">
+            <Label styleClass="titulo-secao" text="Alterar senha" />
+
+            <Label styleClass="rotulo-campo" text="Senha atual *" />
+            <PasswordField fx:id="pwdSenhaAtual" />
+
+            <Label styleClass="rotulo-campo" text="Nova senha *" />
+            <PasswordField fx:id="pwdNovaSenha" promptText="Mínimo de 6 caracteres" />
+
+            <Label styleClass="rotulo-campo" text="Confirmar nova senha *" />
+            <PasswordField fx:id="pwdConfirmarSenha" />
+
+            <Label fx:id="lblMensagemSenha" managed="false" visible="false" wrapText="true" />
+
+            <HBox alignment="CENTER_RIGHT">
+                <Button onAction="#onAlterarSenha" styleClass="btn-primario" text="Alterar senha" />
+            </HBox>
+        </VBox>
+    </HBox>
+</VBox>

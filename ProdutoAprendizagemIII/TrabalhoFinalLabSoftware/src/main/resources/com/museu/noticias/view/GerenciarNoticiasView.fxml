@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="14.0" stylesheets="@../css/estilo.css"
+      xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.museu.noticias.controller.GerenciarNoticiasController">
+
+    <HBox alignment="CENTER_LEFT" spacing="10.0">
+        <Label styleClass="titulo-pagina" text="Gerenciar notícias" />
+        <Region HBox.hgrow="ALWAYS" />
+        <Button onAction="#onNova" styleClass="btn-primario" text="+ Nova notícia" />
+    </HBox>
+
+    <HBox alignment="CENTER_LEFT" spacing="10.0" styleClass="painel-formulario">
+        <TextField fx:id="txtFiltroTitulo" onAction="#onFiltrar" promptText="Filtrar por título..." HBox.hgrow="ALWAYS" />
+        <ComboBox fx:id="cbFiltroSituacao" prefWidth="170.0" promptText="Todas as situações" />
+        <ComboBox fx:id="cbFiltroCategoria" prefWidth="190.0" promptText="Todas as categorias" />
+        <Button onAction="#onFiltrar" styleClass="btn-primario" text="Filtrar" />
+        <Button onAction="#onLimparFiltros" styleClass="btn-secundario" text="Limpar" />
+    </HBox>
+
+    <TableView fx:id="tblNoticias" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colId" prefWidth="50.0" text="ID" />
+            <TableColumn fx:id="colTitulo" prefWidth="320.0" text="Título" />
+            <TableColumn fx:id="colCategoria" prefWidth="130.0" text="Categoria" />
+            <TableColumn fx:id="colAutor" prefWidth="150.0" text="Autor" />
+            <TableColumn fx:id="colSituacao" prefWidth="100.0" text="Situação" />
+            <TableColumn fx:id="colDestaque" prefWidth="80.0" text="Destaque" />
+            <TableColumn fx:id="colDataPublicacao" prefWidth="140.0" text="Publicação" />
+        </columns>
+        <columnResizePolicy>
+            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+        </columnResizePolicy>
+        <placeholder>
+            <Label styleClass="texto-suave" text="Nenhuma notícia cadastrada." />
+        </placeholder>
+    </TableView>
+
+    <HBox alignment="CENTER_LEFT" spacing="10.0">
+        <Button fx:id="btnEditar" onAction="#onEditar" styleClass="btn-secundario" text="✏️ Editar" />
+        <Button fx:id="btnVisualizar" onAction="#onVisualizar" styleClass="btn-secundario" text="👁 Visualizar" />
+        <Separator orientation="VERTICAL" />
+        <Button fx:id="btnPublicar" onAction="#onPublicar" styleClass="btn-primario" text="Publicar" />
+        <Button fx:id="btnArquivar" onAction="#onArquivar" styleClass="btn-secundario" text="Arquivar" />
+        <Button fx:id="btnDestaque" onAction="#onAlternarDestaque" styleClass="btn-destaque" text="★ Destaque" />
+        <Region HBox.hgrow="ALWAYS" />
+        <Button fx:id="btnExcluir" onAction="#onExcluir" styleClass="btn-perigo" text="Excluir" />
+    </HBox>
+</VBox>

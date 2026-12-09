@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="720.0" prefWidth="1200.0" stylesheets="@../css/estilo.css"
+            xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.museu.noticias.controller.PrincipalController">
+
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="12.0" styleClass="barra-topo">
+            <VBox spacing="0.0">
+                <Label styleClass="titulo-app" text="Museu Treze de Maio" />
+                <Label styleClass="subtitulo-app" text="Módulo de Notícias" />
+            </VBox>
+            <Region HBox.hgrow="ALWAYS" />
+            <Label fx:id="lblUsuarioLogado" text="Nome do usuário" />
+            <Label fx:id="lblPerfil" styleClass="badge-perfil" text="PERFIL" />
+        </HBox>
+    </top>
+
+    <left>
+        <VBox prefWidth="220.0" spacing="4.0" styleClass="menu-lateral">
+            <Button fx:id="btnFeed" maxWidth="Infinity" onAction="#onFeed" styleClass="botao-menu" text="📰  Feed de notícias" />
+            <Button fx:id="btnNoticiasSalvas" maxWidth="Infinity" onAction="#onNoticiasSalvas" styleClass="botao-menu" text="🔖  Notícias salvas" />
+
+            <Separator fx:id="sepEditor">
+                <VBox.margin>
+                    <Insets bottom="6.0" top="6.0" />
+                </VBox.margin>
+            </Separator>
+            <Button fx:id="btnGerenciarNoticias" maxWidth="Infinity" onAction="#onGerenciarNoticias" styleClass="botao-menu" text="✏️  Gerenciar notícias" />
+
+            <Separator fx:id="sepAdmin">
+                <VBox.margin>
+                    <Insets bottom="6.0" top="6.0" />
+                </VBox.margin>
+            </Separator>
+            <Button fx:id="btnCategorias" maxWidth="Infinity" onAction="#onCategorias" styleClass="botao-menu" text="🏷️  Categorias" />
+            <Button fx:id="btnUsuarios" maxWidth="Infinity" onAction="#onUsuarios" styleClass="botao-menu" text="👥  Usuários" />
+
+            <Region VBox.vgrow="ALWAYS" />
+
+            <Button fx:id="btnMeuPerfil" maxWidth="Infinity" onAction="#onMeuPerfil" styleClass="botao-menu" text="👤  Meu perfil" />
+            <Button fx:id="btnSair" maxWidth="Infinity" onAction="#onSair" styleClass="botao-menu" text="🚪  Sair" />
+        </VBox>
+    </left>
+
+    <center>
+        <StackPane fx:id="areaConteudo" styleClass="area-conteudo" />
+    </center>
+</BorderPane>

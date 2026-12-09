@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<HBox fx:id="cartaoRaiz" onMouseClicked="#onAbrir" spacing="14.0" styleClass="cartao-noticia"
+      xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.museu.noticias.controller.NoticiaCardController">
+
+    <StackPane minHeight="110.0" minWidth="170.0" prefHeight="110.0" prefWidth="170.0" styleClass="capa-placeholder">
+        <Label styleClass="texto-suave" text="sem imagem" />
+        <ImageView fx:id="imgCapa" fitHeight="110.0" fitWidth="170.0" pickOnBounds="true" preserveRatio="true" />
+    </StackPane>
+
+    <VBox spacing="6.0" HBox.hgrow="ALWAYS">
+        <HBox alignment="CENTER_LEFT" spacing="6.0">
+            <Label fx:id="lblCategoria" styleClass="tag-categoria" text="Categoria" />
+            <Label fx:id="lblDestaque" styleClass="tag-destaque" text="★ Destaque" />
+        </HBox>
+        <Label fx:id="lblTitulo" styleClass="titulo-noticia" text="Título da notícia" wrapText="true" />
+        <Label fx:id="lblResumo" styleClass="resumo-noticia" text="Resumo da notícia..." wrapText="true" />
+        <Label fx:id="lblMeta" styleClass="meta-noticia" text="Por Autor • 01/01/2026 10:00" />
+        <padding>
+            <Insets top="2.0" />
+        </padding>
+    </VBox>
+</HBox>

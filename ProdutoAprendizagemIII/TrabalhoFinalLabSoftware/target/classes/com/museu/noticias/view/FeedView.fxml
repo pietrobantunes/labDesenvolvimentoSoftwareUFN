@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="14.0" stylesheets="@../css/estilo.css"
+      xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.museu.noticias.controller.FeedController">
+
+    <HBox alignment="CENTER_LEFT" spacing="10.0">
+        <Label fx:id="lblTituloPagina" styleClass="titulo-pagina" text="Feed de notícias" />
+        <Region HBox.hgrow="ALWAYS" />
+        <Button onAction="#onAtualizar" styleClass="btn-secundario" text="⟳ Atualizar" />
+    </HBox>
+
+    <HBox fx:id="boxFiltros" alignment="CENTER_LEFT" spacing="10.0" styleClass="painel-formulario">
+        <TextField fx:id="txtBusca" onAction="#onBuscar" promptText="Buscar por palavra-chave..." HBox.hgrow="ALWAYS" />
+        <ComboBox fx:id="cbCategoria" prefWidth="200.0" promptText="Todas as categorias" />
+        <Button defaultButton="true" onAction="#onBuscar" styleClass="btn-primario" text="Buscar" />
+        <Button onAction="#onLimparFiltros" styleClass="btn-secundario" text="Limpar" />
+    </HBox>
+
+    <ScrollPane fitToWidth="true" hbarPolicy="NEVER" VBox.vgrow="ALWAYS">
+        <VBox spacing="16.0">
+            <padding>
+                <Insets bottom="10.0" right="8.0" />
+            </padding>
+
+            <VBox fx:id="secaoDestaques" spacing="10.0">
+                <Label styleClass="titulo-secao" text="★ Em destaque" />
+                <VBox fx:id="boxDestaques" spacing="10.0" />
+            </VBox>
+
+            <VBox spacing="10.0">
+                <Label fx:id="lblSecaoRecentes" styleClass="titulo-secao" text="Mais recentes" />
+                <VBox fx:id="boxNoticias" spacing="10.0" />
+                <Label fx:id="lblVazio" managed="false" styleClass="texto-suave" text="Nenhuma notícia encontrada." visible="false" />
+            </VBox>
+        </VBox>
+    </ScrollPane>
+</VBox>

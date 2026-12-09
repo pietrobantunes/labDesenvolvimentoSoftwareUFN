@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="36e4a408-f9b2-4cda-864f-cc3fe175489d" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExportToHTMLSettings">
+    <option name="OUTPUT_DIRECTORY" value="$PROJECT_DIR$/../TrabalhoFinalLabSoftware\exportToHTML" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0037791338048123" />
+      <entry key="MS500" value="1.4364035054183562" />
+      <entry key="S2" value="3.558138487185685" />
+      <entry key="S5" value="7.627703386283011" />
+      <entry key="S10" value="13.064016783516978" />
+      <entry key="S30" value="25.315447394825302" />
+      <entry key="S60" value="36.29640828706399" />
+      <entry key="M2" value="48.67531357611286" />
+      <entry key="M5" value="65.6572919289545" />
+      <entry key="M10" value="78.50814015250165" />
+      <entry key="M15" value="85.02166592743615" />
+      <entry key="M30" value="98.43098288351702" />
+      <entry key="H1" value="131.83949658023158" />
+      <entry key="H2" value="185.44701274181926" />
+      <entry key="H4" value="236.2585182186542" />
+      <entry key="D1" value="300.07935949339657" />
+      <entry key="W1" value="313.6511104375877" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.923617286946194" />
+      <entry key="MS500" value="1.4115552390076926" />
+      <entry key="S2" value="3.542617283936901" />
+      <entry key="S5" value="7.614986380087235" />
+      <entry key="S10" value="13.053206258660044" />
+      <entry key="S30" value="25.308188712421977" />
+      <entry key="S60" value="36.290941734660365" />
+      <entry key="M2" value="48.6714939242152" />
+      <entry key="M5" value="65.65507965568838" />
+      <entry key="M10" value="78.50673777252838" />
+      <entry key="M15" value="85.02062715484293" />
+      <entry key="M30" value="98.43036815225001" />
+      <entry key="H1" value="131.839090572515" />
+      <entry key="H2" value="185.4467343385364" />
+      <entry key="H4" value="236.25834377201213" />
+      <entry key="D1" value="300.07932308903315" />
+      <entry key="W1" value="313.65110501493933" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NAQRKn9H4Q9eomI5FJuDzQG1TU" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;JUnit.All in TrabalhoFinalLabSoftware.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Museu Treze de Maio.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/TomAyaya/Downloads/TrabalhoFinalLabSoftware&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\TomAyaya\Downloads\TrabalhoFinalLabSoftware" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Maven.Museu Treze de Maio">
+    <configuration name="All in TrabalhoFinalLabSoftware" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="TrabalhoFinalLabSoftware" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="TEST_OBJECT" value="package" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.All in TrabalhoFinalLabSoftware" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="36e4a408-f9b2-4cda-864f-cc3fe175489d" name="Changes" comment="" />
+      <created>1796687383063</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796687383063</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

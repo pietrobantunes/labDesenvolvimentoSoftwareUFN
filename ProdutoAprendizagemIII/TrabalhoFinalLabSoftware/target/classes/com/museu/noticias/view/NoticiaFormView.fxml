@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="14.0" stylesheets="@../css/estilo.css"
+      xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.museu.noticias.controller.NoticiaFormController">
+
+    <HBox alignment="CENTER_LEFT" spacing="10.0">
+        <Label fx:id="lblTituloForm" styleClass="titulo-pagina" text="Nova notícia" />
+        <Region HBox.hgrow="ALWAYS" />
+        <Button cancelButton="true" onAction="#onCancelar" styleClass="btn-secundario" text="Cancelar" />
+        <Button defaultButton="true" onAction="#onSalvar" styleClass="btn-primario" text="Salvar" />
+    </HBox>
+
+    <Label fx:id="lblErro" managed="false" styleClass="mensagem-erro" visible="false" wrapText="true" />
+
+    <ScrollPane fitToWidth="true" hbarPolicy="NEVER" VBox.vgrow="ALWAYS">
+        <HBox spacing="16.0">
+            <padding>
+                <Insets right="8.0" />
+            </padding>
+
+            <VBox spacing="8.0" styleClass="painel-formulario" HBox.hgrow="ALWAYS">
+                <Label styleClass="rotulo-campo" text="Título *" />
+                <TextField fx:id="txtTitulo" promptText="Título da notícia (até 200 caracteres)" />
+
+                <Label styleClass="rotulo-campo" text="Resumo *" />
+                <TextArea fx:id="txtResumo" prefRowCount="3" promptText="Breve resumo exibido no feed (até 500 caracteres)" wrapText="true" />
+
+                <Label styleClass="rotulo-campo" text="Texto *" />
+                <TextArea fx:id="txtTexto" prefRowCount="16" promptText="Texto completo da notícia" wrapText="true" VBox.vgrow="ALWAYS" />
+            </VBox>
+
+            <VBox minWidth="300.0" prefWidth="320.0" spacing="12.0">
+                <VBox spacing="8.0" styleClass="painel-formulario">
+                    <Label styleClass="titulo-secao" text="Publicação" />
+                    <GridPane hgap="8.0" vgap="8.0">
+                        <columnConstraints>
+                            <ColumnConstraints minWidth="80.0" />
+                            <ColumnConstraints hgrow="ALWAYS" />
+                        </columnConstraints>
+
+                        <Label styleClass="rotulo-campo" text="Situação *" GridPane.rowIndex="0" GridPane.columnIndex="0" />
+                        <ComboBox fx:id="cbSituacao" maxWidth="Infinity" promptText="Rascunho" GridPane.rowIndex="0" GridPane.columnIndex="1" />
+
+                        <Label styleClass="rotulo-campo" text="Categoria *" GridPane.rowIndex="1" GridPane.columnIndex="0" />
+                        <ComboBox fx:id="cbCategoria" maxWidth="Infinity" promptText="Selecione" GridPane.rowIndex="1" GridPane.columnIndex="1" />
+
+                        <Label styleClass="rotulo-campo" text="Autor" GridPane.rowIndex="2" GridPane.columnIndex="0" />
+                        <Label fx:id="lblAutor" text="Usuário logado" GridPane.rowIndex="2" GridPane.columnIndex="1" />
+                    </GridPane>
+                    <CheckBox fx:id="chkDestaque" text="Exibir em destaque no topo do feed" />
+                    <Label fx:id="lblDatas" styleClass="meta-noticia" text="Criada em: — | Publicada em: —" wrapText="true" />
+                </VBox>
+
+                <VBox spacing="8.0" styleClass="painel-formulario">
+                    <Label styleClass="titulo-secao" text="Imagem de capa" />
+                    <StackPane minHeight="170.0" prefHeight="170.0" styleClass="capa-placeholder">
+                        <Label styleClass="texto-suave" text="Nenhuma imagem selecionada" />
+                        <ImageView fx:id="imgPreview" fitHeight="170.0" fitWidth="280.0" pickOnBounds="true" preserveRatio="true" />
+                    </StackPane>
+                    <TextField fx:id="txtImagemCapa" editable="false" promptText="Caminho da imagem" />
+                    <HBox spacing="8.0">
+                        <Button onAction="#onEscolherImagem" styleClass="btn-secundario" text="Escolher imagem..." />
+                        <Button onAction="#onRemoverImagem" styleClass="btn-link" text="Remover" />
+                    </HBox>
+                </VBox>
+            </VBox>
+        </HBox>
+    </ScrollPane>
+</VBox>

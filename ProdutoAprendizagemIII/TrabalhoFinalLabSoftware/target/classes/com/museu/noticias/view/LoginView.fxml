@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<HBox prefHeight="560.0" prefWidth="900.0" stylesheets="@../css/estilo.css"
+      xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.museu.noticias.controller.LoginController">
+
+    <VBox alignment="CENTER_LEFT" spacing="12.0" styleClass="painel-login-lateral" HBox.hgrow="ALWAYS" prefWidth="420.0">
+        <padding>
+            <Insets bottom="40.0" left="40.0" right="40.0" top="40.0" />
+        </padding>
+        <Label styleClass="titulo-app" style="-fx-font-size: 30px;" text="Museu Treze de Maio" wrapText="true" />
+        <Label styleClass="subtitulo-app" style="-fx-font-size: 16px;" text="Notícias e Comunicação" />
+        <Label style="-fx-text-fill: #dce8dc;" text="Exposições, eventos, acervo, oficinas e ações com a comunidade negra santa-mariense em um só lugar." wrapText="true" />
+    </VBox>
+
+    <StackPane HBox.hgrow="ALWAYS" prefWidth="480.0">
+        <VBox maxWidth="340.0" maxHeight="-Infinity" spacing="12.0" styleClass="cartao-login">
+            <padding>
+                <Insets bottom="28.0" left="28.0" right="28.0" top="28.0" />
+            </padding>
+            <Label styleClass="titulo-pagina" text="Entrar" />
+            <Label styleClass="texto-suave" text="Acesse com seu e-mail e senha." />
+
+            <Label styleClass="rotulo-campo" text="E-mail" />
+            <TextField fx:id="txtEmail" promptText="seu@email.com" />
+
+            <Label styleClass="rotulo-campo" text="Senha" />
+            <PasswordField fx:id="pwdSenha" onAction="#onEntrar" promptText="••••••••" />
+
+            <Label fx:id="lblErro" managed="false" styleClass="mensagem-erro" visible="false" wrapText="true" />
+
+            <Button defaultButton="true" maxWidth="Infinity" onAction="#onEntrar" styleClass="btn-primario" text="Entrar" />
+
+            <HBox alignment="CENTER" spacing="4.0">
+                <Label styleClass="texto-suave" text="Ainda não tem conta?" />
+                <Hyperlink onAction="#onAbrirCadastro" text="Cadastre-se" />
+            </HBox>
+        </VBox>
+    </StackPane>
+</HBox>

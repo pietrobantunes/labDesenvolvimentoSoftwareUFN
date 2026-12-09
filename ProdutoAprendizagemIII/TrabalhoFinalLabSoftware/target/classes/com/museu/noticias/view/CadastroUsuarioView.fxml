@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane prefHeight="560.0" prefWidth="900.0" stylesheets="@../css/estilo.css"
+           xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.museu.noticias.controller.CadastroUsuarioController">
+
+    <VBox maxHeight="-Infinity" maxWidth="420.0" spacing="10.0" styleClass="cartao-login">
+        <padding>
+            <Insets bottom="28.0" left="28.0" right="28.0" top="28.0" />
+        </padding>
+
+        <Label styleClass="titulo-pagina" text="Criar conta" />
+        <Label styleClass="texto-suave" text="Cadastre-se para acompanhar as notícias do museu." wrapText="true" />
+
+        <Label styleClass="rotulo-campo" text="Nome completo" />
+        <TextField fx:id="txtNome" promptText="Seu nome" />
+
+        <Label styleClass="rotulo-campo" text="E-mail" />
+        <TextField fx:id="txtEmail" promptText="seu@email.com" />
+
+        <Label styleClass="rotulo-campo" text="Senha" />
+        <PasswordField fx:id="pwdSenha" promptText="Mínimo de 6 caracteres" />
+
+        <Label styleClass="rotulo-campo" text="Confirmar senha" />
+        <PasswordField fx:id="pwdConfirmarSenha" promptText="Repita a senha" />
+
+        <Label fx:id="lblErro" managed="false" styleClass="mensagem-erro" visible="false" wrapText="true" />
+
+        <HBox alignment="CENTER_RIGHT" spacing="10.0">
+            <Button cancelButton="true" onAction="#onVoltar" styleClass="btn-secundario" text="Voltar" />
+            <Button defaultButton="true" onAction="#onCadastrar" styleClass="btn-primario" text="Cadastrar" />
+        </HBox>
+    </VBox>
+</StackPane>
